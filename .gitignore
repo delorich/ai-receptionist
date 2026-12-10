@@ -1,0 +1,19 @@
+# секреты и данные, которых в репозитории быть не должно
+config.json
+.env*
+*.key
+*.token
+*.token.txt
+app_secret.txt
+data/
+clients/
+auth_*/
+pair_*.txt
+tunnel_url.txt
+*.log
+*.bak*
+# служебное
+__pycache__/
+*.pyc
+node_modules/
+.venv/

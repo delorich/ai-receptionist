@@ -1,0 +1,13 @@
+{
+  "name": "ai-admin-wa-adapter",
+  "version": "1.0.0",
+  "description": "WhatsApp adapter (Baileys) for the AI receptionist core",
+  "type": "module",
+  "private": true,
+  "scripts": { "start": "node index.mjs" },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.24",
+    "pino": "^10.4.0"
+  },
+  "license": "MIT"
+}
