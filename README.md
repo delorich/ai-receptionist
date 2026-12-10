@@ -79,7 +79,7 @@ sequenceDiagram
 Нужен только Python 3.9+ (проверено на 3.12), сторонних пакетов нет.
 
 ```
-git clone <этот репозиторий> && cd ai-admin
+git clone https://github.com/delorich/ai-receptionist && cd ai-admin
 py -X utf8 demo/run_demo.py          # Windows;  python3 demo/run_demo.py  на Linux и macOS
 py -X utf8 tests/run_all.py          # все тесты
 ```
